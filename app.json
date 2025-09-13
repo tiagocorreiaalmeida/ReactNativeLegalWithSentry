@@ -19,7 +19,8 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.tiagocorreiaalmeida.ReactNativeLegalWithSentry"
     },
     "web": {
       "output": "static",
@@ -38,7 +39,16 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      [
+        "@sentry/react-native/expo",
+        {
+          "url": "#",
+          "project": "#",
+          "organization": "#"
+        }
+      ],
+      "react-native-legal"
     ],
     "experiments": {
       "typedRoutes": true,
